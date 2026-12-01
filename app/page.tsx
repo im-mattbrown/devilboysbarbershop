@@ -127,7 +127,7 @@ function HeroSection() {
             letterSpacing: "0.08em",
           }}
         >
-          Quality. Respect. Hapiness
+          Quality. Respect. Happiness
         </p>
       </div>
     </section>
@@ -339,7 +339,7 @@ export default function Home() {
               Fernando, licensed professional barber has been cutting hair for 10 years. He specializes in curly hair, Edgar haircuts, sharp lines and crisp fades. Very detail oriented, passionate about his craft and friendly. He enjoys going to the gym and playing sports. Fernando is ready to service anyone that comes his way!
             </p>
             <a
-              href="https://booksy.com/en-us/1763695_nandoblendz_barber-shop_134653_sacramento#ba_s=seo"
+              href="https://booksy.com/en-us/1020510_holy-cuts-100_barber-shop_134653_sacramento#ba_s=sh_1"
               target="_blank"
               rel="noopener noreferrer"
               style={{
@@ -511,7 +511,7 @@ export default function Home() {
         name="Nando"
         instagram="@nando_blendz"
         instagramUrl="https://www.instagram.com/nando_blendz/"
-        bookingUrl="https://booksy.com/en-us/1763695_nandoblendz_barber-shop_134653_sacramento#ba_s=seo"
+        bookingUrl="https://booksy.com/en-us/1020510_holy-cuts-100_barber-shop_134653_sacramento#ba_s=sh_1"
         description=" Fernando, licensed professional barber has been cutting hair for 10 years. He specializes in curly hair, Edgar haircuts, sharp lines and crisp fades. Very detail oriented, passionate about his craft and friendly. He enjoys going to the gym and playing sports. Fernando is ready to service anyone that comes his way!"
         videoSrc="https://matte-cdn.b-cdn.net/nandoVideo.mp4"
         services={NANDO_SERVICES}
