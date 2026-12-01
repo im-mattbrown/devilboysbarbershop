@@ -509,8 +509,8 @@ export default function Home() {
         isOpen={activeModal === "nando"}
         onClose={() => setActiveModal(null)}
         name="Nando"
-        instagram="@nando_blendz"
-        instagramUrl="https://www.instagram.com/nando_blendz/"
+        instagram="@nandoblendz100"
+        instagramUrl="https://www.instagram.com/nandoblendz100/"
         bookingUrl="https://booksy.com/en-us/1020510_holy-cuts-100_barber-shop_134653_sacramento#ba_s=sh_1"
         description=" Fernando, licensed professional barber has been cutting hair for 10 years. He specializes in curly hair, Edgar haircuts, sharp lines and crisp fades. Very detail oriented, passionate about his craft and friendly. He enjoys going to the gym and playing sports. Fernando is ready to service anyone that comes his way!"
         videoSrc="https://matte-cdn.b-cdn.net/nandoVideo.mp4"
